@@ -58,6 +58,8 @@ I am a **software engineer and deployment engineer** from Bangladesh who ships c
 
 | Project | What it does |
 |---|---|
+| [**averqon**](https://github.com/jooydebnath/averqon) | Linux firewall & IDS/IPS platform in Python (nftables, REST API, CLI, Next.js dashboard) — `pip install averqon` |
+| [**cycle-ui**](https://github.com/jooydebnath/cycle-ui) | Cycling Batteries Corporation website (Next.js, live demo at cycle-ui.vercel.app) |
 | [**bloodbankmanagement**](https://github.com/jooydebnath/bloodbankmanagement) | Blood bank system for donors, blood stock and requests |
 | [**django_ecommarce**](https://github.com/jooydebnath/django_ecommarce) | E-commerce platform with cart, orders and payments |
 | [**djangoCRM**](https://github.com/jooydebnath/djangoCRM) | CRM for leads, customers and follow-ups |
@@ -85,7 +87,9 @@ I am a **software engineer and deployment engineer** from Bangladesh who ships c
 
 <img src="https://img.shields.io/badge/Pull%20Shark-0E75B6?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark" /> <img src="https://img.shields.io/badge/YOLO-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" /> <img src="https://img.shields.io/badge/GitHub%20Pro-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pro" />
 
-**Next targets:** Quickdraw · Pair Extraordinaire · Starstruck · Galaxy Brain · Arctic Code Vault
+**Earned so far:** Pull Shark · YOLO · Pair Extraordinaire · Quickdraw
+
+**Next targets:** Starstruck · Galaxy Brain
 
 ---
 
